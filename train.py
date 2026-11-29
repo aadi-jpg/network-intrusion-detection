@@ -1,0 +1,1 @@
+train_models(dataset_path, output_dir=None)

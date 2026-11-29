@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files - never commit raw data
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.zip
+
+# Trained models
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Generated artifacts
+artifacts/*
+!artifacts/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+
+# Temporary files
+*.log
